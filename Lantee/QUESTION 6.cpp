@@ -1,0 +1,21 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+
+int main(){
+	string str;
+	
+	cout<<"Enter a string:";
+	cin>> str;
+	
+	if (str.find(`a`) != string::npos)
+	cout <<"contains `a`";
+	else
+	cout<<"Does not contain `a`";
+	
+	return 0;
+}
+
+	
+
